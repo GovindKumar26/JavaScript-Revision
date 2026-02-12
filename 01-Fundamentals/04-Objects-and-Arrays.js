@@ -55,7 +55,7 @@ console.log("Merged:", merged); // { x: 1, y: 2 }
 
 // Spread operator for objects
 const obj1 = { a: 1, b: 2 };
-const obj2 = { b: 3, c: 4 };
+const obj2 = { b: 3, c: 4 }; 
 const combined = { ...obj1, ...obj2 };
 console.log("Combined:", combined); // { a: 1, b: 3, c: 4 }
 
@@ -92,8 +92,8 @@ const employee = {
   }
 };
 
-const { info: { name, position } } = employee;
-console.log("name:", name, "position:", position);
+// const { info: { name, position } } = employee;
+// console.log("name:", name, "position:", position);
 
 // ============================================
 // 4. ARRAYS - CREATION AND BASICS

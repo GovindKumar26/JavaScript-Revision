@@ -195,7 +195,7 @@ Promise.allSettled([promise7, promise8, promise9])
     //   { status: 'fulfilled', value: 'Done' }
     // ]
   });
-
+ 
 // ============================================
 // 8. ASYNC/AWAIT
 // ============================================
